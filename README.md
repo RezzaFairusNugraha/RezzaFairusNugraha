@@ -59,7 +59,7 @@ motto: "Build it fast, ship it safe."
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma&perline=10" alt="Databases" />
 
 ### ⚙️ DevOps & DevSecOps
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,gitlab,jenkins,terraform,ansible,nginx,prometheus,grafana&perline=10" alt="DevOps and CI/CD" />
+<img src="https://skillicons.dev/icons?i=redhat,docker,kubernetes,githubactions,gitlab,jenkins,terraform,ansible,nginx,prometheus,grafana&perline=10" alt="DevOps and CI/CD" />
 
 ### 🛡️ Cybersecurity, Pentesting & OS
 <img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,bash,py,java&perline=10" alt="Security & OS" />
